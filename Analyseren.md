@@ -82,4 +82,4 @@ Hier zie je hoe we het uiteindelijk hebben gemaakt: voor nu staat er nog geen co
 
 <img width="800" height="500" alt="Scherm­afbeelding 2023-11-29 om 10 34 46" src="https://github.com/BibekMA/look-and-feel-corporate-identity/assets/144009662/d852aaa1-e8a8-4c06-a51f-e0646e4cb4a3">
 
-#### Schetsen de hallen website 
+
