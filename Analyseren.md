@@ -16,3 +16,7 @@ Deze week waren we bezig geweest met custom properties. Voordat ik begon keek ik
 
 --------
 Sinds kort zijn we volledig opnieuw begonnen met het maken van onze website. Dit is omdat we vanaf nu mobile first willen beginnen want dat leek ons handiger. Ook hebben we heel wat nieuwe dingen geleerd dat we kunnen toepassen, en dus ook de custom properties. We zijn al bezig met het toepassen van de custom properties, maar we doen het voor nu nog vooral op, typografie en kleuren. Zodra we dit echt goed kunnen zouden we eventueel kunnen uitbreiden naar meer custom properties. 
+
+### Atomic Design & CSS nesting 
+
+
