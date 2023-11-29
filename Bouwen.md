@@ -64,6 +64,10 @@ We hebben ook geleerd om te werken met custom properties, hierin een voorbeeld v
 ```
 
 
+### De hallen website 
+
+Voor de hallen website waren we volledig opnieuw begonnen met omdat, we wilden proberen te werken via mobile first omdat we dit nog niet eerder hadden gedaan. Daarnaast kregen we ook vaker te horen dat het beter/handiger was om mobile first te beginnen. Ook hebben we heel wat nieuwe dingen geleerd dat we kunnen toepassen. 
+
 
 
 
