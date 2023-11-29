@@ -71,7 +71,7 @@ Wat hebben we hiervoor gedaan?
 
 We zijn ten eerste volledig opnieuw begonnen met de website, dit hadden we gedaan omdat we mobile first wilden beginnen. We kregen eerder dit schooljaar en nog steeds, te horen dat het handiger is om mobile first te beginnen, en dat hadden we dan ook gedaan. We hebben ten eerste schetsen gemaakt en daarna zijn we aan de slag gegaan. We passen de user story toe, door twee buttons te maken met vraag en aanbod, als je bijvoorbeeld op vraag klikt zie je all het content dat we hebben gemaakt voor vraag, en andersom ook. 
 
-Hier zie je hoe we het uiteindelijk hebben gemaakt
+Hier zie je hoe we het uiteindelijk hebben gemaakt: voor nu staat er nog geen content in, we hebben hier nog niet de tijd voor gehad + er moet ook javascript bij, dus we willen graag onze tijd nemen bij het maken ervan 👍 
 
-<img width="800" height="600" alt="Scherm­afbeelding 2023-11-29 om 10 34 46" src="https://github.com/BibekMA/look-and-feel-corporate-identity/assets/144009662/d852aaa1-e8a8-4c06-a51f-e0646e4cb4a3">
+<img width="800" height="500" alt="Scherm­afbeelding 2023-11-29 om 10 34 46" src="https://github.com/BibekMA/look-and-feel-corporate-identity/assets/144009662/d852aaa1-e8a8-4c06-a51f-e0646e4cb4a3">
 
