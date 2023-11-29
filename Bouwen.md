@@ -68,8 +68,68 @@ We hebben ook geleerd om te werken met custom properties, hierin een voorbeeld v
 
 Voor de hallen website waren we volledig opnieuw begonnen met omdat, we wilden proberen te werken via mobile first omdat we dit nog niet eerder hadden gedaan. Daarnaast kregen we ook vaker te horen dat het beter/handiger was om mobile first te beginnen. Ook hebben we heel wat nieuwe dingen geleerd dat we kunnen toepassen. 
 
+####Custom properties op de hallen website
+
+Hier is een voorbeeld van custom properties op de hallen website 
+
+```
+:root {
+  --primary-color: #ffffff;
+  --secondary-color: #0a3250;
+  --third-color: #46aa64;
+  --main-font: "AvantGardeGothicMedium";
+}
+
+```
+
+```
 
 
+nav { 
+  & {
+    font-family: var(--main-font);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+    box-shadow: 0 0 0.75rem 0.15rem rgba(26, 42, 52, 0.5);
+  }
+
+
+```
+
+
+#### CSS Nesting op de hallen page 
+
+```
+nav { 
+  & {
+    font-family: var(--main-font);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+    box-shadow: 0 0 0.75rem 0.15rem rgba(26, 42, 52, 0.5);
+  }
+
+  & h1 {
+    display: flex;
+  }
+
+  & span {
+    color: var(--third-color);
+  }
+  
+  & ul {
+    display: none;
+  }
+}
+
+```
 
 
 
