@@ -1,6 +1,8 @@
 ### living styleguide 
 
-Met de leertaak zijn we begonnen met het bouwen van de style guide. 
+Met de leertaak zijn we begonnen met het bouwen van de style guide. Aangezien we met meerdere mensen werken aan de pagina hebben we een taakverdeling gemaakt. Die taakverdeling staat in de issues, we p.p. 2 taken, bijvoorbeeld Img's en Icons. 
+
+Hieronder zie je de eindresultaat van onze website. 
 
 Hier is de link naar de website: https://itsvalyria.github.io/look-and-feel-living-styleguide/
 
@@ -62,7 +64,6 @@ We hebben ook geleerd om te werken met custom properties, hierin een voorbeeld v
 }
 
 ```
-
 
 ### De hallen website 
 
