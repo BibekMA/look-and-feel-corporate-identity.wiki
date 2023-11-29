@@ -60,6 +60,13 @@ Dit is hoe we normaal gesproken CSS schrijven, en daaronder zie je hoe het eruit
 
 ```
 
+#### Problemen CSS nesting 
+
+We zijn al bezig met CSS nesting, dit gaat tot nu toe redelijk goed, alleen zijn we wel wat problemen tegengekomen. Aangezien CSS nesting nog best nieuw is werkt het nog niet heel goed op Safari. Zodra we de live page openen op Safari, zie je dat de helft van onze CSS er niet instaat omdat safari de nesting niet begrijpt. Omdat wij hierdoor niet snapte hoe we verder moesten hadden we aan Dorien feedback gevraagd. Ze liet ons weten dat we nog een aantal aanpassingen moesten doen in onze code, want de stukjes code over nesting hadden we goed genoeg voor Google Chrome geschreven, alleen blijkbaar niet goed genoeg voor Safari, hier gaan we dus nog even naar kijken. 
+
+
+
+
 
 ### De hallen website
 
