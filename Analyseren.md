@@ -17,6 +17,45 @@ Deze week waren we bezig geweest met custom properties. Voordat ik begon keek ik
 --------
 Sinds kort zijn we volledig opnieuw begonnen met het maken van onze website. Dit is omdat we vanaf nu mobile first willen beginnen want dat leek ons handiger. Ook hebben we heel wat nieuwe dingen geleerd dat we kunnen toepassen, en dus ook de custom properties. We zijn al bezig met het toepassen van de custom properties, maar we doen het voor nu nog vooral op, typografie en kleuren. Zodra we dit echt goed kunnen zouden we eventueel kunnen uitbreiden naar meer custom properties. 
 
-### Atomic Design & CSS nesting 
+### Atomic Design 
+
+We hadden les gekregen over atomic design, ik was zelf niet aanwezig bij  de les, alleen ik kreeg te horen van Koen dat het wel handig is om even te checken wat het was. Dus heb ik naar de slides in team gekeken en een artikel gelezen. 
+
+Atomic design is een methodiek om de onderdelen van pagina’s onder te verdelen in elementen en groepen zodat je een solide basis hebt om een website mee te ontwerpen en te bouwen. De term Atomic design is bedacht door [Brad Frost](https://bradfrost.com/blog/post/atomic-web-design/). Brad gebruikt het periodieke stelsel als metafoor voor een pagina binnen een website. 
+
+### CSS nesting 
+
+Om te kijken wat CSS nesting is, heb ik gekeken naar de powerpoint en een artikel. (https://blog.logrocket.com/native-css-nesting/)
+
+CSS nesting helpt je netter CSS schrijven. Hier is een voorbeeld:  
 
 
+Dit is hoe we normaal gesproken CSS schrijven, en daaronder zie je hoe het eruit ziet als je gebruik maakt van CSS nesting
+
+```
+.header {
+  background-color: blue;
+}
+
+.header p {
+  font-size: 16px;
+}
+.header p span:hover{
+  color: green
+} 
+
+```
+```
+
+.header {
+  background-color: blue;
+  p {
+    font-size: 16px;
+    span {
+      &:hover {
+        color: green
+      }
+    }
+  }
+
+```
