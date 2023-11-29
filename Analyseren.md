@@ -12,5 +12,7 @@ Voordat we beginnen met de living stylguide website maken we eerst een Miro Boar
 
 ### Custom properties 
 
-Deze week waren we bezig geweest met custom properties. Voordat ik begon keek ik eerst de powerpoint slider terug, vervolgens keek ik online een beetje hoe alles werkte, (dus met artikelen en YouTube videos). En vervolgens ging ik aan de slag. Ik heb de properties toegepast in de living style guide, en een andere website waar ik thuis mee bezig was
+Deze week waren we bezig geweest met custom properties. Voordat ik begon keek ik eerst de powerpoint slider terug, vervolgens keek ik online een beetje hoe alles werkte, (dus met artikelen en YouTube videos). En vervolgens ging ik aan de slag. Ik heb de properties toegepast in de living style guide, en een andere website waar ik thuis mee bezig was.
 
+--------
+Sinds kort zijn we volledig opnieuw begonnen met het maken van onze website. Dit is omdat we vanaf nu mobile first willen beginnen want dat leek ons handiger. Ook hebben we heel wat nieuwe dingen geleerd dat we kunnen toepassen, en dus ook de custom properties. We zijn al bezig met het toepassen van de custom properties, maar we doen het voor nu nog vooral op, typografie en kleuren. Zodra we dit echt goed kunnen zouden we eventueel kunnen uitbreiden naar meer custom properties. 
