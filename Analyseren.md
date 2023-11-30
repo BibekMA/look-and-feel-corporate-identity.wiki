@@ -1,9 +1,10 @@
 
 ### Living style-guide
 
-Vandaag (week 1) hebben we gewerkt aan de deeltaak living style-guide. We hebben een user-interface inventory gemaakt, hierin staan all onze huistypen van hele de hallen groep bij elkaar. Hiermee kunnen we naar elkaars werk gaan kijken en inspiratie opdoen. Uiteindelijk gaan we beslissen welke huisstijl we definitief willen toepassen
- 
+We hebben deze week gewerkt aan de living style-luide. Voordat we begonnen hadden we eerst een user interface inventory gemaakt, hierin staan alle huisstijlen die we tot nu toe hebben gemaakt in. Nu we alles bij elkaar hebben kunnen we een definitieve keuze maken voor de officiele huisstijl. 
+
 <img width="500" height="350" alt="Scherm­afbeelding 2023-11-13 om 10 50 39" src="https://github.com/BibekMA/look-and-feel-corporate-identity/assets/144009662/5d71a910-eb18-4d3a-be31-52375af2d69f">
+
 
 Voordat we beginnen met de living stylguide website maken we eerst een Miro Board aan. Hierin komt gemaakt werk te staan van: Eva, Koen, Zainab, Ryan en Bibek. Dit doen we om te kijken wat we allemaal hebben gemaakt en welk huisstijl we definitief willen aanhouden. Vervolgens hebben we via de issues een taakverdeling gemaakt, we hadden een aantal issues gemaakt en verdeelde ze zo op dat iedereen twee taken had. Nu we dit hebben gedaan kunnen we beginnen met het bouwen aan de site. 
 
