@@ -11,9 +11,14 @@ Sinds kort zijn we volledig opnieuw begonnen met het maken van onze website. Dit
 
 ### Atomic Design 
 
-We hadden les gekregen over atomic design, ik was zelf niet aanwezig bij  de les, alleen ik kreeg te horen van Koen dat het wel handig is om even te checken wat het was. Dus heb ik naar de slides in team gekeken en een artikel gelezen. 
+We hadden les gekregen over atomic design, ik was zelf niet aanwezig bij  de les, alleen ik kreeg te horen van Koen dat het wel handig is om even te checken wat het was. Dus heb ik naar de slides in team gekeken en heb ik een artikel gevonden die ik nog ga lezen.
+ 
+:https://www.bluebirdday.nl/blog/atomic-design-wat-is-hoe-werkt-
+het#:~:text=Atomic%20design%20is%20een%20methodiek,een%20pagina%20binnen%20een%20website.
 
 Atomic design is een methodiek om de onderdelen van pagina’s onder te verdelen in elementen en groepen zodat je een solide basis hebt om een website mee te ontwerpen en te bouwen. De term Atomic design is bedacht door [Brad Frost](https://bradfrost.com/blog/post/atomic-web-design/). Brad gebruikt het periodieke stelsel als metafoor voor een pagina binnen een website. 
+
+
 
 ### CSS nesting 
 
