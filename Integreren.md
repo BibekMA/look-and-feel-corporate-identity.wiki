@@ -1,3 +1,3 @@
-### Github
+### Hoe werken wij samen
 
-We werken met zijn drieën in een repository, we pushen en pullen alles via GitHub Desktop. Tijdens het pushen hadden we af en toe problemen, ik begreep niet altijd wat de probleem was maar op een of ander manier is het me toch uiteindelijk gelukt om alles te pushen/pullen, zonder dat ik werk ben kwijt geraakt, of dat werk van andere verdwenen is.
+Wij werken allemaal tegelijk aan de website. Via Whatsapp stemmen we af wie pushed en pulled. Het is niet de meest veilige manier, maar voor ons werkt het wel. We hebben één keer een probleem gehad met mergen, maar we weten nu hoe we dat kunnen voorkomen. Koen en ik hebben ook gelijk geforked zodat we zelf ook aan de wiki kunnen werken.    
