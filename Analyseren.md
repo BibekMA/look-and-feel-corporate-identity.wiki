@@ -9,6 +9,15 @@ Voordat we beginnen met de living stylguide website maken we eerst een Miro Boar
 
 We hebben deze week gewerkt aan de living style-luide. Voordat we begonnen hadden we eerst een user interface inventory gemaakt, hierin staan alle huisstijlen die we tot nu toe hebben gemaakt in. Nu we alles bij elkaar hebben kunnen we een definitieve keuze maken voor de officiele huisstijl. 
 
+#### taakverdeling living styleguide
+
+Voor het bouwen van de website hebben we ten eerste een taakverdeling gemaakt, dit deden we door issues in te schieten, bijvoorbeeld: issues: img en Issues: icons etc etc. Vervolgens verdeelde we de issues 2 p.p. 
+
+#### eindresultaat living styleguide 
+
+Hier is de link naar de website: https://itsvalyria.github.io/look-and-feel-living-styleguide/
+
+<img width="500" height="350" alt="Scherm­afbeelding 2023-11-22 om 12 22 58" src="https://github.com/BibekMA/look-and-feel-corporate-identity/assets/144009662/43272ede-d552-4bea-aefa-988b771fc94a">
 
 
 
